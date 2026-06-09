@@ -1,2 +1,2 @@
 # HelloWorld
-First Repositoy
+First Repository
